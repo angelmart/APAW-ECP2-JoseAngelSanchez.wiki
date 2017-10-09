@@ -29,14 +29,14 @@ Parámetros | Respuesta
 -- | --
 -- | OK (200) {{"id":1,"name":"company1"}, {"id":2,"name":"company2"}} 
 
-## Crear una nueva persona de personal POST /staffs
+## Crear una nueva persona (personal) POST /staffs
 Ejemplo: POST /staffs {Federico}
 
 Entrada | Respuesta | Respuesta sin nombre del personal o nombre vacío
 -- | -- | --
 staffName:String Nombre de la persona | CREATED (201) | BAD_REQUEST(400) {"error":"StaffInvalidException"}
 
-## Leer una persona de staff GET /staffs/{id}
+## Leer una persona (personal) GET /staffs/{id}
 Ejemplo: GET /staffs/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
@@ -44,7 +44,7 @@ Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | OK (200) {"name":"Federico"} | BAD_REQUEST(400){"error":"StaffIdNotFoundException"}{"error":"NumberFormatException"}
 
 
-## Lista de las personas de staff GET /staffs
+## Lista de las personas (personal) GET /staffs
 Ejemplo: GET /staffs
 
 Parámetros | Respuesta
