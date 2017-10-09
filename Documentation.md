@@ -1,5 +1,6 @@
 # Introducción
 Gestión de empresas y personal.
+Esta aplicación permitirá crear empresas y personal, obtener la información de los mismos y eliminar empresas.
 
 ## Entities
 A continuación presentamos el diagrama de clases del paquete de entidades:
