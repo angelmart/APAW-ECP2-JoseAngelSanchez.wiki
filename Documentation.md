@@ -4,6 +4,8 @@ Gestión de empresas y personal.
 ## Entities
 A continuación presentamos el diagrama de clases del paquete de entidades:
 
+![diagramaClases](https://github.com/angelmart/APAW-ECP2-JoseAngelSanchez/blob/master/ECP-company-staff.png)
+
 # API REST
 ## Crear una nueva empresa POST /companies
 Ejemplo: POST /companies {company1}
