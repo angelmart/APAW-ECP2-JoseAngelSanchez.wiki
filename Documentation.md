@@ -8,7 +8,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## Crear una nueva empresa POST /companies
 Ejemplo: POST /companies {company1}
 
-Entrada | Respuesta | Respuesta sin nombre de empresa
+Entrada | Respuesta | Respuesta sin nombre de empresa o nombre vacío
 -- | -- | --
 companyName:String Nombre de la empresa | CREATED (201) | BAD_REQUEST(400) {"error":"CompanyNameInvalidException"}
 
@@ -30,7 +30,7 @@ Parámetros | Respuesta
 ## Crear una nueva persona de personal POST /staffs
 Ejemplo: POST /staffs {Federico}
 
-Entrada | Respuesta | Respuesta sin nombre de empresa
+Entrada | Respuesta | Respuesta sin nombre del personal o nombre vacío
 -- | -- | --
 staffName:String Nombre de la persona | CREATED (201) | BAD_REQUEST(400) {"error":"StaffInvalidException"}
 
