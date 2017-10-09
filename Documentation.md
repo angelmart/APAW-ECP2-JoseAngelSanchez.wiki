@@ -23,8 +23,8 @@ Parámetros | Respuesta | Respuesta si id no existe si id no entero
 ## Lista de las empresas GET /companies
 Ejemplo: GET /companies
 
-Parámetros | Respuesta | Respuesta si id no existe si id no entero
--- | -- 
+Parámetros | Respuesta
+-- | --
 -- | OK (200) {{"id":1,"name":"company1"}, {"id":2,"name":"company2"}} 
 
 ## Crear una nueva persona de personal POST /staffs
@@ -46,7 +46,7 @@ Parámetros | Respuesta | Respuesta si id no existe si id no entero
 Ejemplo: GET /staffs
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
--- | -- | --
+-- | --
 -- | OK (200) {{"name":"Federico"}, {"name":"Diego"}} 
 
 ## Eliminar una empresa DELETE /companies/{id}
