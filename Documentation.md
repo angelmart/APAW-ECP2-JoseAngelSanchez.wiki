@@ -17,29 +17,29 @@ Ejemplo: GET /companies/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {2.51} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"CompanyInvalidException"}
+-- | OK (200) {"id":1,"name":"company1"} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"Exception"}
 
 
 ## Lista de las empresas GET /companies
 Ejemplo: GET /companies
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
--- | -- | --
--- | OK (200) {2.51} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"CompanyInvalidException"}
+-- | -- 
+-- | OK (200) {{"id":1,"name":"company1"}, {"id":2,"name":"company2"}} 
 
 ## Crear una nueva persona de personal POST /staffs
-Ejemplo: POST /staffs {staffName}
+Ejemplo: POST /staffs {Federico}
 
 Entrada | Respuesta | Respuesta sin nombre de empresa
 -- | -- | --
-companyName:String Nombre de la persona | CREATED (201) | BAD_REQUEST(400) {"error":"StaffNameInvalidException"}
+staffName:String Nombre de la persona | CREATED (201) | BAD_REQUEST(400) {"error":"StaffInvalidException"}
 
 ## Leer una persona de staff GET /staffs/{id}
 Ejemplo: GET /staffs/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {2.51} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"StaffInvalidException"}
+-- | OK (200) {"name":"Federico"} | BAD_REQUEST(400){"error":"StaffIdNotFoundException"}{"error":"Exception"}
 
 
 ## Lista de las personas de staff GET /staffs
@@ -47,13 +47,13 @@ Ejemplo: GET /staffs
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {2.51} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"CompanyInvalidException"}
+-- | OK (200) {{"name":"Federico"}, {"name":"Diego"}} 
 
 ## Eliminar una empresa DELETE /companies/{id}
 Ejemplo: DELETE /companies/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {2.51} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"CompanyInvalidException"}
+-- | OK (200) | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"Exception"}
 
 
