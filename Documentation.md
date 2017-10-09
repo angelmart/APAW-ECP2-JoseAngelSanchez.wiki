@@ -9,6 +9,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 # API REST
 ## Crear una nueva empresa POST /companies
 Admite varias veces el mismo nombre de empresa, pero no llamadas sin nombre on con nombre vacío. En caso de suministrar varios nombres diferentes se tomará como válido el último introducido.
+
 Ejemplo: POST /companies {company1}
 
 Entrada | Respuesta | Respuesta sin nombre de empresa o nombre vacío
@@ -31,8 +32,10 @@ Parámetros | Respuesta
 -- | OK (200) [{"id":1,"name":"company1"}, {"id":2,"name":"company2"}]
 
 ## Crear una nueva persona (personal) POST /staffs
-Ejemplo: POST /staffs {Federico}
 Admite varias veces el mismo nombre de persona, pero no llamadas sin nombre on con nombre vacío. En caso de suministrar varios nombres diferentes se tomará como válido el último introducido.
+
+Ejemplo: POST /staffs {Federico}
+
 
 Entrada | Respuesta | Respuesta sin nombre del personal o nombre vacío
 -- | -- | --
