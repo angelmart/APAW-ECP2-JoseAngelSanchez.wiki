@@ -45,7 +45,7 @@ Parámetros | Respuesta | Respuesta si id no existe si id no entero
 ## Lista de las personas de staff GET /staffs
 Ejemplo: GET /staffs
 
-Parámetros | Respuesta | Respuesta si id no existe si id no entero
+Parámetros | Respuesta
 -- | --
 -- | OK (200) {{"name":"Federico"}, {"name":"Diego"}} 
 
