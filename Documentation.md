@@ -27,7 +27,7 @@ Ejemplo: GET /companies
 
 Parámetros | Respuesta
 -- | --
--- | OK (200) {{"id":1,"name":"company1"}, {"id":2,"name":"company2"}} 
+-- | OK (200) [{"id":1,"name":"company1"}, {"id":2,"name":"company2"}]
 
 ## Crear una nueva persona (personal) POST /staffs
 Ejemplo: POST /staffs {Federico}
@@ -49,7 +49,7 @@ Ejemplo: GET /staffs
 
 Parámetros | Respuesta
 -- | --
--- | OK (200) {{"name":"Federico"}, {"name":"Diego"}} 
+-- | OK (200) [{"name":"Federico"}, {"name":"Diego"}] 
 
 ## Eliminar una empresa DELETE /companies/{id}
 Ejemplo: DELETE /companies/1
