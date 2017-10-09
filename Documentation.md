@@ -57,7 +57,8 @@ Parámetros | Respuesta
 -- | OK (200) [{"name":"Federico"}, {"name":"Diego"}] 
 
 ## Eliminar una empresa DELETE /companies/{id}
-Devuelve OK si se elimina con éxito, error en caso contrario.
+Responde con OK si se elimina con éxito, error en caso contrario.
+
 Ejemplo: DELETE /companies/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
