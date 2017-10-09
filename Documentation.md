@@ -19,7 +19,7 @@ Ejemplo: GET /companies/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {"id":1,"name":"company1"} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"Exception"}
+-- | OK (200) {"id":1,"name":"company1"} | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"NumberFormatException"}
 
 
 ## Lista de las empresas GET /companies
@@ -41,7 +41,7 @@ Ejemplo: GET /staffs/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) {"name":"Federico"} | BAD_REQUEST(400){"error":"StaffIdNotFoundException"}{"error":"Exception"}
+-- | OK (200) {"name":"Federico"} | BAD_REQUEST(400){"error":"StaffIdNotFoundException"}{"error":"NumberFormatException"}
 
 
 ## Lista de las personas de staff GET /staffs
@@ -56,6 +56,6 @@ Ejemplo: DELETE /companies/1
 
 Parámetros | Respuesta | Respuesta si id no existe si id no entero
 -- | -- | --
--- | OK (200) | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"Exception"}
+-- | OK (200) | BAD_REQUEST(400){"error":"CompanyIdNotFoundException"}{"error":"NumberFormatException"}
 
 
